@@ -6,5 +6,5 @@ Please see the [Installation Guide](Installation Guide) page for instructions on
 
 Please see the [Getting Started] page for an overview of getting started.
 
-The [User Guide](User Guide) provides detailed information about using the CALYPSO application.
+The [User Manual](User Manual) provides detailed information about using the CALYPSO application.
 
