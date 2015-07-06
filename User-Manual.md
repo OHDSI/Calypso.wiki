@@ -1,1 +1,2 @@
-TBD
+# Introduction
+For a brief overview of Calypso, refer to the [Getting Started] (Getting Started) page, which gives an overview of the application, general features and a walk-through for creating a feasibility study project.  This User Guide is intended for audiences looking to get into the details of study creation, the types of criteria and general troubleshooting if you encounter errors.  However, before using CALYPSO, it is important to understand key concepts that you will counter when using the application.  Please review the [Key Concepts] (Key Concepts) prior to reading this guide, because it is important that the terminology is understood before trying to digest this documentation.
