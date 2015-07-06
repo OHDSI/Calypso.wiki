@@ -59,3 +59,20 @@ The second tab is the Inclusion Rule tab (Figure 4). This is where you specify a
 </tr>
 </tbody>
 </table>
+
+## Concept Sets Tab
+The third tab (Figure ) holds all the concept set definitions that will be referenced in this study.  A Concept Set is a way of selecting concepts from the OMOP Vocabulary where you start with an ancestor concept ID, and select descendants or mapped concepts to be included, or excluded, from the concept set expression.  An expression which selects concepts of Depressive Disorder without Bipolar would be defined as selecting all descendant concepts of 'Depressive Disorder' while excluding concepts descended from Bipolar Disorder.  For this example, we will define concept sets for amputations, Metformin treatments, T1 and T2 diabetes.
+
+<table width="100%" border="0">
+<tbody>
+<tr>
+  <td>IMG HERE</td>
+</tr>
+<tr>
+  <td>Figure : Concept Sets Tab</td>
+</tr>
+</tbody>
+</table>
+
+## Results
+Once a study is generated against a target CDM, the results can be viewed in the Results tab.  The results show how each inclusion rule impacted the inclusion of the index population into the matching population.
